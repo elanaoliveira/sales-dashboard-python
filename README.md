@@ -2,62 +2,67 @@
 
 ## 📖 Overview
 
-This project was developed to analyze construction materials sales using Python.
+This project was developed using Python to analyze sales data for construction materials.
 
-The dashboard presents key performance indicators (KPIs), sales analysis and data visualizations that support decision-making.
-
----
+The dashboard calculates key performance indicators (KPIs) and generates visual charts to support business decision-making.
 
 ## 🚀 Technologies
 
 - Python
 - Pandas
 - Matplotlib
+- DataFrame
+- Queue (FIFO)
 
----
-
-## ✨ Features
+## 📊 Features
 
 - Sales Dashboard
-- KPI Analysis
-- Sales Charts
-- Business Insights
-- Data Visualization
-
----
+- Total Sales KPI
+- Average Sales KPI
+- Best Sales Month
+- Bar Chart Visualization
+- Data Analysis
 
 ## 📂 Project Structure
 
-```text
+```
 sales-dashboard-python
 │
 ├── dashboard.py
 ├── sales.csv
 ├── README.md
 ├── report.pdf
-├── images/
-└── docs/
+└── images/
 ```
 
----
+## 📈 Results
 
-## 📸 Dashboard Preview
+The dashboard provides:
 
-*Images will be added soon.*
+- Total Sales
+- Average Sales
+- Best Sales Month
+- Sales Growth Visualization
 
----
+## 🎯 Skills Demonstrated
 
-## 🎯 Project Goals
+- Python Programming
+- Data Analysis
+- Data Visualization
+- Pandas
+- Matplotlib
+- Business Intelligence
+- Problem Solving
 
-- Analyze sales data
-- Create interactive visualizations
-- Generate business insights
-- Practice Python for Data Analytics
+## 📚 Academic Project
 
----
+This project was developed as part of the Information Systems Management course in the Civil Engineering program at Centro Universitário Celso Lisboa. It demonstrates the use of Python for data analysis, KPI calculation, graphical visualization, and data organization. These objectives and technologies are described in the project report.  [oai_citation:0‡dasboard- elana Copia.pdf](sediment://file_00000000a564820ebf9e13b43328e8f5)
 
 ## 👩‍💻 Author
 
-Elana Oliveira
+**Elana Oliveira**
 
-Backend Developer | Software Development Student
+Software Development Student
+
+LinkedIn:
+https://linkedin.com/in/euelanaoliveira
